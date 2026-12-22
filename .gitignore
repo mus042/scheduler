@@ -1,0 +1,21 @@
+# Dependencies and build output
+node_modules/
+dist/
+dist */
+web-build/
+
+# Local settings (copy .env.example to .env)
+.env
+.env.*
+!.env.example
+!.env.test.example
+
+# Expo
+.expo/
+
+# OS and editor files
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.sw?
